@@ -6,3 +6,4 @@
 - 2026-01-13: Looked through the recent changes once more before moving on.
 - 2026-01-14: Wrote down one open question about configuration defaults.
 - 2026-01-17: Thought a bit about how to keep the README from growing too long.
+- 2026-01-21: Noted that a short example would help explain the main entry point.
