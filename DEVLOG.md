@@ -9,3 +9,4 @@
 - 2026-01-21: Noted that a short example would help explain the main entry point.
 - 2026-01-24: Looked at the examples again and wrote down one idea to make them clearer.
 - 2026-01-30: Jotted down two follow-up questions about the current structure.
+- 2026-02-03: Summarised what is in this repo for my own future reference.
