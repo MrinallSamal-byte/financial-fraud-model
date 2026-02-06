@@ -10,3 +10,4 @@
 - 2026-01-24: Looked at the examples again and wrote down one idea to make them clearer.
 - 2026-01-30: Jotted down two follow-up questions about the current structure.
 - 2026-02-03: Summarised what is in this repo for my own future reference.
+- 2026-02-06: Read through the setup section once more and noted one sentence to simplify.
