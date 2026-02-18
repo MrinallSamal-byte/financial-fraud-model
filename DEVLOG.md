@@ -12,3 +12,4 @@
 - 2026-02-03: Summarised what is in this repo for my own future reference.
 - 2026-02-06: Read through the setup section once more and noted one sentence to simplify.
 - 2026-02-11: Added a reminder to look at naming consistency in a future pass.
+- 2026-02-18: Looked over the recent diff and wrote down one small thing to double-check.
