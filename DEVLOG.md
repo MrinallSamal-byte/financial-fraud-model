@@ -21,3 +21,4 @@
 - 2026-03-31: Spent a little time reviewing recent changes and checking nothing obvious was missed.
 - 2026-04-18: Wrote down a short summary of what changed recently for quick reference.
 - 2026-09-13: Checked the notes against the current state of the repo.
+- 2026-09-18: Short review of the project's structure; nothing looked out of place.
