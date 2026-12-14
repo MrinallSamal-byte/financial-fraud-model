@@ -1,0 +1,106 @@
+# Changelog
+
+## December 2026
+
+Documentation improvement series (docs-only PRs). Each entry is one merged PR from this series.
+
+- 2026-11-01: Add model serving app operations handbook note (Dec 2026 docs #001).
+- 2026-11-01: Add feature engineering scripts operations handbook note (Dec 2026 docs #002).
+- 2026-11-02: Add data cleaning scripts operations handbook note (Dec 2026 docs #003).
+- 2026-11-02: Add data loader operations handbook note (Dec 2026 docs #004).
+- 2026-11-03: Add eda credit card analysis operations handbook note (Dec 2026 docs #005).
+- 2026-11-03: Add exploratory data analysis operations handbook note (Dec 2026 docs #006).
+- 2026-11-03: Add model training scripts operations handbook note (Dec 2026 docs #007).
+- 2026-11-04: Add mlops pipeline operations handbook note (Dec 2026 docs #008).
+- 2026-11-04: Add mlops tracking operations handbook note (Dec 2026 docs #009).
+- 2026-11-05: Add model explainer operations handbook note (Dec 2026 docs #010).
+- 2026-11-05: Add lime explainer operations handbook note (Dec 2026 docs #011).
+- 2026-11-06: Add flask api tests operations handbook note (Dec 2026 docs #012).
+- 2026-11-06: Add api test suite operations handbook note (Dec 2026 docs #013).
+- 2026-11-06: Add eda notebook operations handbook note (Dec 2026 docs #014).
+- 2026-11-07: Add data cleaning notebook operations handbook note (Dec 2026 docs #015).
+- 2026-11-07: Add feature engineering notebook operations handbook note (Dec 2026 docs #016).
+- 2026-11-08: Add model training notebook operations handbook note (Dec 2026 docs #017).
+- 2026-11-08: Add model explainer notebook operations handbook note (Dec 2026 docs #018).
+- 2026-11-09: Add mlops notebook operations handbook note (Dec 2026 docs #019).
+- 2026-11-09: Add flask app package operations handbook note (Dec 2026 docs #020).
+- 2026-11-09: Add model serving app troubleshooting guide note (Dec 2026 docs #021).
+- 2026-11-10: Add feature engineering scripts troubleshooting guide note (Dec 2026 docs #022).
+- 2026-11-10: Add data cleaning scripts troubleshooting guide note (Dec 2026 docs #023).
+- 2026-11-11: Add data loader troubleshooting guide note (Dec 2026 docs #024).
+- 2026-11-11: Add eda credit card analysis troubleshooting guide note (Dec 2026 docs #025).
+- 2026-11-11: Add exploratory data analysis troubleshooting guide note (Dec 2026 docs #026).
+- 2026-11-12: Add model training scripts troubleshooting guide note (Dec 2026 docs #027).
+- 2026-11-12: Add mlops pipeline troubleshooting guide note (Dec 2026 docs #028).
+- 2026-11-13: Add mlops tracking troubleshooting guide note (Dec 2026 docs #029).
+- 2026-11-13: Add model explainer troubleshooting guide note (Dec 2026 docs #030).
+- 2026-11-14: Add lime explainer troubleshooting guide note (Dec 2026 docs #031).
+- 2026-11-14: Add flask api tests troubleshooting guide note (Dec 2026 docs #032).
+- 2026-11-14: Add api test suite troubleshooting guide note (Dec 2026 docs #033).
+- 2026-11-15: Add eda notebook troubleshooting guide note (Dec 2026 docs #034).
+- 2026-11-15: Add data cleaning notebook troubleshooting guide note (Dec 2026 docs #035).
+- 2026-11-16: Add feature engineering notebook troubleshooting guide note (Dec 2026 docs #036).
+- 2026-11-16: Add model training notebook troubleshooting guide note (Dec 2026 docs #037).
+- 2026-11-17: Add model explainer notebook troubleshooting guide note (Dec 2026 docs #038).
+- 2026-11-17: Add mlops notebook troubleshooting guide note (Dec 2026 docs #039).
+- 2026-11-17: Add flask app package troubleshooting guide note (Dec 2026 docs #040).
+- 2026-11-18: Add model serving app accessibility checklist note (Dec 2026 docs #041).
+- 2026-11-18: Add feature engineering scripts accessibility checklist note (Dec 2026 docs #042).
+- 2026-11-19: Add data cleaning scripts accessibility checklist note (Dec 2026 docs #043).
+- 2026-11-19: Add data loader accessibility checklist note (Dec 2026 docs #044).
+- 2026-11-20: Add eda credit card analysis accessibility checklist note (Dec 2026 docs #045).
+- 2026-11-20: Add exploratory data analysis accessibility checklist note (Dec 2026 docs #046).
+- 2026-11-20: Add model training scripts accessibility checklist note (Dec 2026 docs #047).
+- 2026-11-21: Add mlops pipeline accessibility checklist note (Dec 2026 docs #048).
+- 2026-11-21: Add mlops tracking accessibility checklist note (Dec 2026 docs #049).
+- 2026-11-22: Add model explainer accessibility checklist note (Dec 2026 docs #050).
+- 2026-11-22: Add lime explainer accessibility checklist note (Dec 2026 docs #051).
+- 2026-11-23: Add flask api tests accessibility checklist note (Dec 2026 docs #052).
+- 2026-11-23: Add api test suite accessibility checklist note (Dec 2026 docs #053).
+- 2026-11-23: Add eda notebook accessibility checklist note (Dec 2026 docs #054).
+- 2026-11-24: Add data cleaning notebook accessibility checklist note (Dec 2026 docs #055).
+- 2026-11-24: Add feature engineering notebook accessibility checklist note (Dec 2026 docs #056).
+- 2026-11-25: Add model training notebook accessibility checklist note (Dec 2026 docs #057).
+- 2026-11-25: Add model explainer notebook accessibility checklist note (Dec 2026 docs #058).
+- 2026-11-25: Add mlops notebook accessibility checklist note (Dec 2026 docs #059).
+- 2026-11-26: Add flask app package accessibility checklist note (Dec 2026 docs #060).
+- 2026-11-26: Add model serving app testing notes note (Dec 2026 docs #061).
+- 2026-11-27: Add feature engineering scripts testing notes note (Dec 2026 docs #062).
+- 2026-11-27: Add data cleaning scripts testing notes note (Dec 2026 docs #063).
+- 2026-11-28: Add data loader testing notes note (Dec 2026 docs #064).
+- 2026-11-28: Add eda credit card analysis testing notes note (Dec 2026 docs #065).
+- 2026-11-28: Add exploratory data analysis testing notes note (Dec 2026 docs #066).
+- 2026-11-29: Add model training scripts testing notes note (Dec 2026 docs #067).
+- 2026-11-29: Add mlops pipeline testing notes note (Dec 2026 docs #068).
+- 2026-11-30: Add mlops tracking testing notes note (Dec 2026 docs #069).
+- 2026-11-30: Add model explainer testing notes note (Dec 2026 docs #070).
+- 2026-12-01: Add lime explainer testing notes note (Dec 2026 docs #071).
+- 2026-12-01: Add flask api tests testing notes note (Dec 2026 docs #072).
+- 2026-12-01: Add api test suite testing notes note (Dec 2026 docs #073).
+- 2026-12-02: Add eda notebook testing notes note (Dec 2026 docs #074).
+- 2026-12-02: Add data cleaning notebook testing notes note (Dec 2026 docs #075).
+- 2026-12-03: Add feature engineering notebook testing notes note (Dec 2026 docs #076).
+- 2026-12-03: Add model training notebook testing notes note (Dec 2026 docs #077).
+- 2026-12-04: Add model explainer notebook testing notes note (Dec 2026 docs #078).
+- 2026-12-04: Add mlops notebook testing notes note (Dec 2026 docs #079).
+- 2026-12-04: Add flask app package testing notes note (Dec 2026 docs #080).
+- 2026-12-05: Add model serving app maintenance checklist note (Dec 2026 docs #081).
+- 2026-12-05: Add feature engineering scripts maintenance checklist note (Dec 2026 docs #082).
+- 2026-12-06: Add data cleaning scripts maintenance checklist note (Dec 2026 docs #083).
+- 2026-12-06: Add data loader maintenance checklist note (Dec 2026 docs #084).
+- 2026-12-07: Add eda credit card analysis maintenance checklist note (Dec 2026 docs #085).
+- 2026-12-07: Add exploratory data analysis maintenance checklist note (Dec 2026 docs #086).
+- 2026-12-07: Add model training scripts maintenance checklist note (Dec 2026 docs #087).
+- 2026-12-08: Add mlops pipeline maintenance checklist note (Dec 2026 docs #088).
+- 2026-12-08: Add mlops tracking maintenance checklist note (Dec 2026 docs #089).
+- 2026-12-09: Add model explainer maintenance checklist note (Dec 2026 docs #090).
+- 2026-12-09: Add lime explainer maintenance checklist note (Dec 2026 docs #091).
+- 2026-12-09: Add flask api tests maintenance checklist note (Dec 2026 docs #092).
+- 2026-12-10: Add api test suite maintenance checklist note (Dec 2026 docs #093).
+- 2026-12-10: Add eda notebook maintenance checklist note (Dec 2026 docs #094).
+- 2026-12-11: Add data cleaning notebook maintenance checklist note (Dec 2026 docs #095).
+- 2026-12-11: Add feature engineering notebook maintenance checklist note (Dec 2026 docs #096).
+- 2026-12-12: Add model training notebook maintenance checklist note (Dec 2026 docs #097).
+- 2026-12-12: Add model explainer notebook maintenance checklist note (Dec 2026 docs #098).
+- 2026-12-12: Add mlops notebook maintenance checklist note (Dec 2026 docs #099).
+- 2026-12-13: Add flask app package maintenance checklist note (Dec 2026 docs #100).
